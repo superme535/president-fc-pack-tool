@@ -1,0 +1,13 @@
+# DeepSeek Harness (dsh): adds the President FC pack tools as an MCP server.
+# Use once:     dsh web --patch "<tool>/integrations/dsh-presfc.patch.yml"
+# Or keep it:   copy the "- insert:" block below into ~/.dsh/profiles/<profile>/cordis.patch.yml
+# Replace the path in args if the tool is somewhere else.
+- insert:
+    - id: mcp-presfc
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: presfc
+        transport: stdio
+        command: python
+        args: ['<tool folder>/run_server.py']   # or run: PresidentFC-PackTool.exe setup
+        toolCallTimeoutMs: 120000

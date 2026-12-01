@@ -1,0 +1,28 @@
+# PyInstaller version resource (Windows file properties)
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(0, 1, 0, 0),
+    prodvers=(0, 1, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable('040904B0', [
+        StringStruct('CompanyName', 'Community tool (unofficial)'),
+        StringStruct('FileDescription', 'Unofficial database pack builder for President FC'),
+        StringStruct('FileVersion', '0.1.0.0'),
+        StringStruct('InternalName', 'PresidentFC-PackTool'),
+        StringStruct('LegalCopyright', 'MIT License. Not affiliated with Komochigame.'),
+        StringStruct('OriginalFilename', 'PresidentFC-PackTool.exe'),
+        StringStruct('ProductName', 'PresidentFC Pack Tool (unofficial)'),
+        StringStruct('ProductVersion', '0.1.0.0')
+      ])
+    ]),
+    VarFileInfo([VarStruct('Translation', [1033, 1200])])
+  ]
+)
